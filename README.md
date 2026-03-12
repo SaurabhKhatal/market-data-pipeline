@@ -55,7 +55,9 @@ This helps test how resilient the ETL pipeline is.
 ---
 System Architecture
 
-![Market Data Pipeline Architecture](images/Architecture.png)
+<p align="center">
+  <img src="images/architecture.png" width="650">
+</p>
 
 ---
 ETL Pipeline
@@ -116,7 +118,7 @@ Execution time: 0.02s
 ---
 
 Running the Project
-    
+
 Requirements
 
 Docker
