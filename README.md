@@ -56,7 +56,7 @@ This helps test how resilient the ETL pipeline is.
 System Architecture
 
 <p align="center">
-  <img src="images/architecture.png" width="650">
+  <img src="https://raw.githubusercontent.com/SaurabhKhatal/market-data-pipeline/main/images/Architecture.png" width="650">
 </p>
 
 ---
